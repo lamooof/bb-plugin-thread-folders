@@ -1,0 +1,50 @@
+{
+  "name": "bb-plugin-thread-folders",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.49",
+    "bbPluginSdk": ">=0.6.132"
+  },
+  "bb": {
+    "name": "Thread Folders",
+    "description": "Organize BB threads in collapsible folders and open projects on any connected machine.",
+    "branding": {
+      "icon": "Folder"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "description": "Organize BB threads in collapsible folders and open projects on any connected machine.",
+  "bbMarketplace": {
+    "category": "thread-management",
+    "screenshots": [
+      "./screenshots/folders.png",
+      "./screenshots/create-folder.png"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lamooof/bb-plugin-thread-folders.git"
+  },
+  "keywords": [
+    "bb-plugin",
+    "sidebar",
+    "projects",
+    "workspaces"
+  ]
+}
